@@ -1,0 +1,5 @@
+# Optional: multilingual transformer sentiment (≈1.1 GB model download on first use).
+-r requirements.txt
+transformers>=4.47
+torch>=2.5
+sentencepiece>=0.2

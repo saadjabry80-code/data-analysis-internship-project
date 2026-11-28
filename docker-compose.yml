@@ -1,0 +1,16 @@
+# Local PostgreSQL for development:  docker compose up -d db
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: trendlens
+      POSTGRES_PASSWORD: trendlens
+      POSTGRES_DB: trendlens
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trendlens"]
+      interval: 5s
+      retries: 10
+volumes:
+  pgdata:

@@ -1,0 +1,14 @@
+Video ID,Trending Day,Video Title,Channel,Category,Publish Time,Tags,View Count,Like Count,Comments,Region
+abc123def45,2026-03-01,Amazing new song by Nova Ray!,Nova Music,10,2026-02-28T18:00:00Z,"music|pop|nova",1.2M,"45,000",1200,US
+abc123def45,2026-03-02,Amazing new song by Nova Ray!,Nova Music,10,2026-02-28T18:00:00Z,"music|pop|nova","1,850,000",61000,1500,US
+abc123def45,2026-03-02,Amazing new song by Nova Ray!,Nova Music,10,2026-02-28T18:00:00Z,"music|pop|nova","1,700,000",60000,1400,US
+abc123def45,2026-03-04,Amazing new song by Nova Ray!,Nova Music,10,2026-02-28T18:00:00Z,"music|pop|nova",2300000,70000,1700,US
+zzz999yyy88,2026-03-01,Worst day ever: car crash on highway,News Now,25,2026-03-01T06:30:00Z,news,350000,2000,900,us
+zzz999yyy88,2026-03-02,Worst day ever: car crash on highway,News Now,25,2026-03-01T06:30:00Z,news,410000,,950,US
+,2026-03-01,Missing id video,Someone,24,2026-03-01T00:00:00Z,,1000,10,1,US
+noviews0001,2026-03-01,Video without views,Someone,24,2026-03-01T00:00:00Z,,N/A,10,1,US
+baddate0001,not a date,Bad date video,Someone,24,2026-03-01T00:00:00Z,,5000,10,1,US
+gb000000001,2026-03-01,  Great football highlights  ,Sports Hub,Sports,bad-timestamp,football,800000,30000,2500,GB
+gb000000001,2026-03-03,Great football highlights,Sports Hub,Sports,bad-timestamp,football,950000,33000,2600,GB
+zerov000001,2026-03-03,Zero view upload,Someone,22,2026-03-03T00:00:00Z,,0,0,0,GB
+xx000000001,2026-03-03,Unknown country video,Someone,22,2026-03-03T00:00:00Z,,100,1,1,XYZ

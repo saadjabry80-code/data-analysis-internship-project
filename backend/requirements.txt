@@ -1,0 +1,22 @@
+# Data/analytics libraries: exact versions the test-suite was run against.
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+openpyxl==3.1.5
+reportlab==5.0.1
+requests==2.34.2
+chardet==7.7.0
+pydantic==2.13.5
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+
+# Web / database layer: minimum versions (not installable in the build sandbox; see README).
+fastapi>=0.120
+SQLAlchemy>=2.0.36,<2.1
+alembic>=1.14
+psycopg[binary]>=3.2
+vaderSentiment>=3.3.2
+langdetect>=1.0.9

@@ -1,0 +1,24 @@
+# Render blueprint for the API. Frontend goes to Vercel (see docs/DEPLOYMENT.md).
+services:
+  - type: web
+    name: trendlens-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false          # paste your Supabase/Render Postgres URL (postgresql+psycopg://...)
+      - key: YOUTUBE_API_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false          # e.g. https://trendlens.vercel.app
+      - key: STORAGE_DIR
+        value: /var/data/storage
+    disk:
+      name: storage
+      mountPath: /var/data
+      sizeGB: 1

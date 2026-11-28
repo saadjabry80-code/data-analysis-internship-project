@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html, body { background: #0a0b0e; }
+body {
+  @apply text-ink antialiased;
+  background-image:
+    radial-gradient(900px 420px at 12% -10%, rgba(61,123,255,.07), transparent 60%),
+    radial-gradient(700px 380px at 100% 0%, rgba(212,165,55,.045), transparent 60%);
+  background-attachment: fixed;
+}
+::selection { background: rgba(61,123,255,.35); }
+* { scrollbar-width: thin; scrollbar-color: #2e323d transparent; }
+.tabular { font-variant-numeric: tabular-nums; }
+table.data { @apply w-full text-sm; }
+table.data th { @apply sticky top-0 z-10 bg-bg-raised px-3 py-2 text-left text-2xs font-semibold uppercase tracking-wide text-ink-faint; }
+table.data td { @apply border-t border-line px-3 py-2 text-ink-muted; }
+table.data tr:hover td { @apply bg-bg-hover/50; }
+.js-plotly-plot .plotly .modebar { background: transparent !important; }
+.js-plotly-plot .plotly .modebar-btn path { fill: #5f6573 !important; }
